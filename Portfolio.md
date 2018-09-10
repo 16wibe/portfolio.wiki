@@ -1,3 +1,3 @@
-# Välkommen till min portfölj!
+## Välkommen till min portfölj!
 
-De viktigaste arbetena finns länkade här nedanför:
+**De viktigaste arbetena finns länkade här nedanför:**
